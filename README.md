@@ -10,8 +10,8 @@
 
 ---
 
-This project was designed and developed by students from **Dhanush Indla**.
-Feel free to connect with us and explore our work!
+This project was designed and developed by **Dhanush Indla**.
+Feel free to connect and explore our work!
 
 
 ---
